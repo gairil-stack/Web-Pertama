@@ -1,0 +1,404 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: gray;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.header {
+    background-color: white;
+    padding: 20px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 1px solid white;
+}
+
+.judul {
+    color: darkcyan;
+    font-size: 25px;
+}
+
+.header ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.header ul li a {
+    text-decoration: none;
+    color: gray;
+    font-size: 14px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.header ul li a:hover {
+    color: lightskyblue;
+}
+
+
+.banner {
+    background: linear-gradient(135deg, blue, lightskyblue);
+    color: white;
+    padding: 65px 30px;
+    text-align: center;
+    background-image: url(./Annotation\ 2026-09-26\ 044824.png);
+}
+
+.banner h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.banner p {
+    font-size: 16px;
+}
+
+
+.content {
+    padding: 30px;
+}
+
+.content h2 {
+    color: blue;
+    margin-bottom: 15px;
+    font-size: 23px;
+}
+
+.content h3 {
+    color: gray;
+    margin-bottom: 8px;
+}
+
+.content p {
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+.home {
+    text-align: center;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    margin-bottom: 25px;
+}
+
+.home img {
+    width: 170px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    margin: 15px 0;
+}
+
+.home h2 {
+    margin-bottom: 10px;
+}
+
+.home p {
+    max-width: 650px;
+    margin: auto;
+    text-align: center;
+}
+
+
+.about {
+    padding: 25px;
+    margin-bottom: 25px;
+    background-color:  white;
+    border: 1px solid white;
+    border-radius: 10px;
+}
+
+
+.kontak {
+    padding: 25px;
+    margin-bottom: 25px;
+    background-color: white;
+    border-radius: 10px;
+}
+
+.kontak p {
+    margin-bottom: 8px;
+}
+
+
+.pendidikan {
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid  white;
+    border-radius: 10px;
+}
+
+.pendidikan-item {
+    padding: 15px;
+    margin-bottom: 12px;
+    background-color:  white;
+    border-left: 4px solid blue;
+    border-radius: 5px;
+}
+
+.pendidikan-item p {
+    margin-bottom: 3px;
+}
+
+
+/* SKILLS */
+.skills {
+    padding: 25px;
+    margin-bottom: 25px;
+    background-color:  white;
+    border-radius: 10px;
+}
+
+.skills ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    list-style: none;
+    margin: 10px 0 20px;
+}
+
+.skills ul li {
+    background-color:  white;
+    color: blue;
+    padding: 8px 18px;
+    border-radius: 20px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.skills ul li:hover {
+    background-color: darkturquoise;
+    color: white;
+    transform: translateY(-3px);
+}
+
+
+.pengalaman {
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 1px solid  white;
+    border-radius: 10px;
+}
+
+.pengalaman-item {
+    background-color:  white;
+    padding: 18px;
+    margin-bottom: 15px;
+    border-left: 4px solid blue;
+    border-radius: 5px;
+}
+
+
+.sosial-media {
+    padding: 25px;
+    margin-bottom: 25px;
+    background-color:  white;
+    border-radius: 10px;
+}
+
+.sosial-media a {
+    color: blue;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.sosial-media a:hover {
+    color: darkblue;
+    text-decoration: underline;
+}
+
+
+
+.footer {
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.copy {
+    font-size: 14px;
+}
+
+
+@media screen and (max-width: 768px) {
+
+    .container {
+        width: 95%;
+        margin: 15px auto;
+    }
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .header ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .header ul li a {
+        font-size: 13px;
+    }
+
+    .banner {
+        padding: 45px 15px;
+    }
+
+    .banner h1 {
+        font-size: 27px;
+    }
+
+    .content {
+        padding: 18px;
+    }
+
+    .home {
+        padding: 20px;
+    }
+
+    .home img {
+        width: 140px;
+        height: 140px;
+    }
+
+    .content h2 {
+        font-size: 20px;
+    }
+
+}
+
+
+@media screen and (max-width: 480px) {
+
+    .judul {
+        font-size: 22px;
+    }
+
+    .header ul {
+        gap: 10px;
+    }
+
+    .header ul li a {
+        font-size: 12px;
+    }
+
+    .banner h1 {
+        font-size: 23px;
+    }
+
+    .banner p {
+        font-size: 14px;
+    }
+
+    .content {
+        padding: 12px;
+    }
+
+    .skills ul {
+        gap: 8px;
+    }
+
+    .skills ul li {
+        font-size: 12px;
+        padding: 6px 12px;
+    }
+
+}
+
+
+.dark-mode {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.dark-mode .container {
+    background-color: #1e1e1e;
+}
+
+.dark-mode .header {
+    background-color: #1e1e1e;
+    border-bottom: 1px solid #444;
+}
+
+.dark-mode .header ul li a {
+    color: white;
+}
+
+.dark-mode .content h2,
+.dark-mode .content h3 {
+    color: lightskyblue;
+}
+
+.dark-mode .about,
+.dark-mode .pendidikan,
+.dark-mode .pengalaman {
+    background-color: black;
+    border-color: gray;
+}
+
+.dark-mode .home,
+.dark-mode .kontak,
+.dark-mode .skills,
+.dark-mode .sosial-media,
+.dark-mode .pendidikan-item,
+.dark-mode .pengalaman-item {
+    background-color: #252525;
+}
+
+.dark-mode .skills ul li {
+    background-color: #1e40af;
+    color: white;
+}
+
+.dark-mode .content p {
+    color: #eeeeee;
+}
+
+.dark-mode .judul {
+    color: #60a5fa;
+}
+
+#tombol {
+    padding: 9px 15px;
+    border: none;
+    border-radius: 5px;
+    background-color: #2563eb;
+    color: white;
+    cursor: pointer;
+}
+
+#tombol:hover {
+    background-color: #1e40af;
+}
+
